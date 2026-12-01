@@ -1,0 +1,22 @@
+[
+  {
+    "original_filename": "PI_Light_v31_Original_Dense_5Backbones_3Datasets_FINBERT_TOKENIZER_FIXED.ipynb",
+    "source_sha256": "207ab738ee3a5ec00797c9925aaacada3e91973abac205766e41ef8dea3913d5",
+    "source_only_copy": "notebooks/dense_backbones.ipynb"
+  },
+  {
+    "original_filename": "pi-light-v31-adaptive-flops-multidataset-fixed-fp32(2).ipynb",
+    "source_sha256": "2dc6fc785459af134c84b950df5b4f05362ef4b50d171e8eb19d47c3f41be004",
+    "source_only_copy": "notebooks/pi_light_bert_mini.ipynb"
+  },
+  {
+    "original_filename": "recent-adaptive-baselines-adtp-skipgpt-device-fixed.ipynb",
+    "source_sha256": "c9f82dc2ffb239e8122e9cf922f4c37c6fc9107f2069c865eae0678572d2e061",
+    "source_only_copy": "notebooks/adaptive_baselines.ipynb"
+  },
+  {
+    "original_filename": "recent-baselines-2024-2026-multidataset-benchmark.ipynb",
+    "source_sha256": "ec3dd5bec26d43eb04228d96b51792e01ab001a5138a88904e918b6caa3792fb",
+    "source_only_copy": "notebooks/recent_baselines.ipynb"
+  }
+]

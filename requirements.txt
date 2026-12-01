@@ -1,0 +1,12 @@
+# Proposed reproducibility environment (not the original notebook's captured lockfile).
+# Install PyTorch for your CPU/CUDA platform first if a specific CUDA wheel is needed.
+torch>=2.4,<3
+transformers>=4.48,<5
+datasets>=3,<5
+huggingface-hub>=0.25,<1
+tokenizers>=0.21,<0.23
+numpy>=1.26,<3
+pandas>=2.0,<3
+scikit-learn>=1.4,<2
+tqdm>=4.66,<5
+sentencepiece>=0.2,<1

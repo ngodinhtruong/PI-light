@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper and archived software release."
+title: "PI-Light v3.1: Research Code (replace with final software title)"
+type: software
+authors:
+  - family-names: "REPLACE"
+    given-names: "REPLACE"
+version: "0.1.0"
+# repository-code: "<verified GitHub URL>"
+# doi: "<verified Zenodo DOI>"
+# date-released: YYYY-MM-DD
+# license: "<author-approved SPDX license>"

@@ -1,0 +1,14 @@
+{
+  "datasets": ["ds100", "fiqa2018", "twitterfin"],
+  "baseline_datasets": ["ds100", "fiqa2018", "twitterfin", "sentfin"],
+  "seeds": [42, 123, 2026],
+  "split_seed": 42,
+  "max_epochs": 50,
+  "patience": 15,
+  "batch_protocol": "effective128",
+  "budget_mode": "pi_adaptive_flops",
+  "dense_stages": 2,
+  "max_len": 160,
+  "vocab_budget": 4000,
+  "latency_samples": 100
+}
