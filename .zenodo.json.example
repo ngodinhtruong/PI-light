@@ -1,8 +1,0 @@
-{
-  "title": "PI-Light v3.1: Research Code (replace with final software title)",
-  "description": "Research code for financial sentiment classification with PI-guided adaptive computation and compact vocabulary. Replace with verified release description.",
-  "creators": [{"name": "REPLACE WITH VERIFIED AUTHOR NAME"}],
-  "upload_type": "software",
-  "keywords": ["financial sentiment analysis", "adaptive inference", "BERT", "efficient NLP"],
-  "version": "0.1.0"
-}
